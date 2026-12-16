@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imperial Talent Academy, sport, music and tech for Nairobi schools</title>
+<meta name="description" content="Imperial Talent Academy runs co-curricular football, swimming, skating, music, coding and AI programmes for schools and families in Nairobi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600&family=Red+Hat+Text:wght@400;500&family=Red+Hat+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="banner">
+  <div class="container banner__inner">
+    <p>Consultations open for Nairobi schools and parents.</p>
+    <a href="#book">Book one</a>
+  </div>
+</div>
+
+<header class="bar">
+  <div class="container bar__inner">
+    <a class="brand" href="#top" aria-label="Imperial Talent Academy, home">
+      <span class="brand__crop"><img src="site-assets/logo.jpg" width="1280" height="1075" alt=""></span>
+    </a>
+    <nav class="bar__links" aria-label="Main">
+      <a class="bar__link" href="#activities">Activities</a>
+      <a class="bar__link" href="#questions">Questions</a>
+      <a class="btn" href="#book" aria-label="Book a consultation">Book<span class="bar__more">&nbsp;a consultation</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container">
+      <h1>Kick, swim, skate, code, play.</h1>
+      <div class="hero__foot">
+        <p class="lead">Sport, music and tech programmes for Nairobi schools and families.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#book">Book a consultation</a>
+          <a class="btn" href="#activities">See the activities</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="activities" id="activities" aria-labelledby="act-h">
+    <div class="container">
+      <div class="head">
+        <h2 id="act-h">Nine activities, one academy</h2>
+        <div class="tabs" role="tablist" aria-label="Activity area">
+          <button type="button" role="tab" id="tab-sport" aria-controls="panel-sport" aria-selected="true">Sport</button>
+          <button type="button" role="tab" id="tab-music" aria-controls="panel-music" aria-selected="false" tabindex="-1">Music</button>
+          <button type="button" role="tab" id="tab-tech" aria-controls="panel-tech" aria-selected="false" tabindex="-1">Tech</button>
+        </div>
+      </div>
+
+      <section class="panel" role="tabpanel" id="panel-sport" aria-labelledby="tab-sport">
+        <dl class="ruled">
+          <div><dt>Football</dt><dd>Passing, positions and match play</dd></div>
+          <div><dt>Swimming</dt><dd>Water confidence through to full strokes</dd></div>
+          <div><dt>Skating</dt><dd>Balance, stopping and turning safely</dd></div>
+        </dl>
+        <figure class="photo panel__visual" data-slot="sport" data-alt="Academy learners at football, swimming or skating">
+          <img src="site-assets/sport-football-goal.jpg" width="1920" height="1920" alt="A football goal on a grass pitch with long tree shadows" style="object-position: 50% 45%" loading="lazy">
+        </figure>
+      </section>
+
+      <section class="panel" role="tabpanel" id="panel-music" aria-labelledby="tab-music">
+        <dl class="ruled">
+          <div><dt>Drums</dt><dd>Kit, timing and reading rhythms</dd></div>
+          <div><dt>Keyboard</dt><dd>Chords, scales and both hands together</dd></div>
+          <div><dt>Guitar</dt><dd>Strumming, chords and first songs</dd></div>
+          <div><dt>Voice</dt><dd>Breath, pitch and singing to a room</dd></div>
+        </dl>
+        <figure class="photo panel__visual" data-slot="music" data-alt="A learner at the drum kit with a coach on guitar">
+          <img src="site-assets/music-drums-coach.jpg" width="739" height="1600" alt="A boy in a red shirt plays the drum kit while a coach plays guitar behind him" style="object-position: 50% 60%" loading="lazy">
+        </figure>
+      </section>
+
+      <section class="panel" role="tabpanel" id="panel-tech" aria-labelledby="tab-tech">
+        <dl class="ruled">
+          <div><dt>Coding</dt><dd>Writing real programs from the first line</dd></div>
+          <div><dt>AI</dt><dd>How machines learn, by training small ones</dd></div>
+        </dl>
+        <div class="panel__visual code-slot" data-slot="tech" data-kind="product" data-alt="Learners coding on laptops in a session">
+          <figure class="entry" data-keep>
+            <figcaption class="entry__head"><span>Coding</span><span>Sample first exercise</span></figcaption>
+            <pre class="notebook"><code>secret = 7
+guess = int(input("Guess a number: "))
+
+if guess == secret:
+    print("You got it")
+else:
+    print("Try again")</code></pre>
+            <p class="entry__foot"><span class="chip">Beginner</span> A guessing game in Python</p>
+          </figure>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <section class="lesson" aria-labelledby="lesson-h">
+    <div class="container">
+      <h2 id="lesson-h">A music session, as it runs</h2>
+      <div class="pair">
+        <figure>
+          <div class="photo pair__a" data-slot="lesson-1" data-alt="Two learners sharing a keyboard">
+            <img src="site-assets/music-keyboard.jpg" width="739" height="1600" alt="Two pupils in navy jumpers play a keyboard side by side" style="object-position: 50% 56%" loading="lazy">
+          </div>
+          <figcaption>Keyboard, two learners at one instrument</figcaption>
+        </figure>
+        <figure>
+          <div class="photo pair__b" data-slot="lesson-2" data-alt="A learner at the drum kit, sticks crossed">
+            <img src="site-assets/music-drums.jpg" width="739" height="1600" alt="A girl in a navy school jumper plays the drum kit" style="object-position: 50% 58%" loading="lazy">
+          </div>
+          <figcaption>Drums, learning to cross sticks</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="questions" aria-labelledby="faq-h">
+    <div class="container faq__grid">
+      <h2 id="faq-h">Asked before booking</h2>
+      <div class="ruled faq__rows">
+        <div><h3>Who are the programmes for?</h3><p>Pupils at our partner schools, beginners included.</p></div>
+        <div><h3>How does a school start?</h3><p>Book a consultation. We look at your timetable and spaces, then propose a programme.</p></div>
+        <div><h3>Can parents enrol a child?</h3><p>Yes. Tell us the child’s school and age, and we will say what is running.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="book" id="book" aria-labelledby="book-h">
+    <div class="container book__grid">
+      <div class="book__head">
+        <h2 id="book-h">Book a consultation</h2>
+        <p class="lead">For a school programme or for your child.</p>
+        <dl class="ruled facts">
+          <div><dt>Where</dt><dd>Nairobi, <span class="fill" data-fill="area">area to be confirmed</span></dd></div>
+          <div><dt>Call or WhatsApp</dt><dd><span class="fill" data-fill="phone">number to be added</span></dd></div>
+        </dl>
+      </div>
+      <form class="entry form" data-endpoint="" novalidate>
+        <p class="entry__head"><span>Consultation request</span></p>
+        <div class="form__body">
+          <fieldset class="seg">
+            <legend class="visually-hidden">I am enquiring as</legend>
+            <input type="radio" name="role" id="role-school" value="school" checked><label for="role-school">A school</label>
+            <input type="radio" name="role" id="role-parent" value="parent"><label for="role-parent">A parent</label>
+          </fieldset>
+          <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+          <div class="field field--wide"><label for="f-school">School</label><input id="f-school" name="school" type="text" autocomplete="organization"></div>
+          <div class="field field--wide"><label for="f-int">Interested in</label><input id="f-int" name="interest" type="text"></div>
+          <div class="form__foot">
+            <button class="btn btn--primary" type="submit">Request a consultation</button>
+            <p class="form__help" id="form-help" aria-live="polite"></p>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <a class="brand brand--foot" href="#top" aria-label="Imperial Talent Academy, back to top">
+        <span class="brand__crop"><img src="site-assets/logo.jpg" width="1280" height="1075" alt="" loading="lazy"></span>
+      </a>
+      <nav aria-label="Sport"><p>Sport</p><a href="#activities">Football</a><a href="#activities">Swimming</a><a href="#activities">Skating</a></nav>
+      <nav aria-label="Music"><p>Music</p><a href="#activities">Drums</a><a href="#activities">Keyboard</a><a href="#activities">Guitar</a><a href="#activities">Voice</a></nav>
+      <nav aria-label="Tech"><p>Tech</p><a href="#activities">Coding</a><a href="#activities">AI</a></nav>
+      <nav aria-label="Academy"><p>Academy</p><a href="#questions">Questions</a><a href="#book">Book a consultation</a></nav>
+    </div>
+    <p class="footer__small" data-credits>Imperial Talent Academy, Nairobi, Kenya. Photographs: Imperial Talent Academy; football goal by <a href="https://commons.wikimedia.org/wiki/File:Goal_on_the_move_(5772132849).jpg">Håkan Dahlström</a> (CC BY 2.0, Wikimedia Commons).</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  const show = (t, focus) => {
+    tabs.forEach((o) => { const on = o === t; o.setAttribute('aria-selected', on); o.tabIndex = on ? 0 : -1; document.getElementById(o.getAttribute('aria-controls')).hidden = !on; });
+    if (focus) t.focus();
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => show(t));
+    t.addEventListener('keydown', (e) => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); show(tabs[(i + d + tabs.length) % tabs.length], true); }
+    });
+  });
+  if (tabs.length) show(tabs[0]);
+  document.querySelectorAll('form[data-endpoint]').forEach((form) => {
+    const help = form.querySelector('[aria-live]');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const bad = [...form.querySelectorAll('input[required]')].filter((i) => !i.checkValidity());
+      form.querySelectorAll('input').forEach((i) => i.removeAttribute('aria-invalid'));
+      if (bad.length) { bad.forEach((i) => { i.setAttribute('aria-invalid', 'true'); i.setAttribute('aria-describedby', help.id); }); help.textContent = 'Add your name and a phone number so we can reach you.'; bad[0].focus(); return; }
+      if (!form.dataset.endpoint) { help.textContent = 'Nothing was sent: this form is not connected yet.'; return; }
+      fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form) })
+        .then((r) => { help.textContent = r.ok ? 'Thank you. We will call you to arrange a time.' : 'That did not go through. Try again in a minute.'; })
+        .catch(() => { help.textContent = 'That did not go through. Try again in a minute.'; });
+    });
+  });
+})();
+</script>
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>

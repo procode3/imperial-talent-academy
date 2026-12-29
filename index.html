@@ -5,240 +5,334 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Imperial Talent Academy, sport, performing arts and tech in Nairobi</title>
 <meta name="description" content="Imperial Talent Academy, formerly Eagle City Talent Academy, runs football, basketball, swimming, skating, taekwondo, music, ballet, dance, chess, art and craft, coding and AI programmes for Nairobi schools and families.">
+<meta name="theme-color" content="#e7e6e4">
+<link rel="icon" type="image/webp" href="site-assets/ball.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@700&family=Karla:wght@400;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="page" id="top">
 
-<header class="slab">
-  <div class="container slab__inner">
-    <a class="brand" href="#top" aria-label="Imperial Talent Academy, home">
-      <span class="brand__crop"><img src="site-assets/logo.jpg" width="1280" height="1075" alt=""></span>
-    </a>
-    <nav class="slab__links" aria-label="Main">
-      <a class="slab__link" href="#activities">Programmes</a>
-      <a class="slab__link" href="#about">About</a>
-      <a class="slab__link" href="#questions">Who we work with</a>
-      <a class="btn btn--primary" href="#book" aria-label="Book a consultation">Book<span class="slab__more">&nbsp;a consultation</span></a>
+<header class="top">
+  <a class="top__logo" href="#top" aria-label="Imperial Talent Academy, home"><img src="site-assets/logo-mark.webp" width="590" height="165" alt=""></a>
+  <div class="top__bar">
+    <nav class="top__links" id="menu" aria-label="Main">
+      <a href="#activities">Activities</a>
+      <a href="#academy">The academy</a>
+      <a href="#fees">Fees</a>
     </nav>
+    <div class="top__end">
+      <a class="top__tel" href="tel:+254706471362">+254 706 471 362</a>
+      <button class="top__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <a class="btn btn--small" href="#book" data-booking="consultation" aria-label="Book a consultation"><span>Book<span class="top__more"> a consultation</span></span></a>
+    </div>
   </div>
 </header>
 
 <main id="main">
-  <section class="hero" id="top" aria-labelledby="hero-h">
-    <div class="container hero__grid">
-      <div class="hero__text">
-        <h1 id="hero-h">Achieving excellence together</h1>
-        <p class="lead">Sport, performing arts and tech programmes for Nairobi schools and families.</p>
-        <div class="actions">
-          <a class="btn btn--primary" href="#book">Book a consultation</a>
-          <a class="btn" href="#activities">See the programmes</a>
-        </div>
-      </div>
-      <div class="hero__visual">
-        <figure class="photo hero__photo" data-slot="hero" data-alt="A learner at the drum kit with a coach on guitar">
-          <img src="site-assets/music-drums-coach.jpg" width="739" height="1600" alt="A boy plays the drum kit while a coach plays guitar behind him" style="object-position: 50% 58%">
-        </figure>
-        <nav class="codes" aria-label="Programme areas">
-          <a class="code code--sport" href="#sport">Sport</a>
-          <a class="code code--arts" href="#arts">Performing arts</a>
-          <a class="code code--mind" href="#mind">Mind and tech</a>
-        </nav>
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="hero__text">
+      <h1 id="hero-h">Achieving excellence together</h1>
+      <p class="lead">Sport, performing arts and tech programmes for Nairobi schools and families.</p>
+      <div class="cta">
+        <a class="btn" href="#book" data-booking="consultation">Book a consultation</a>
+        <a class="btn btn--line" href="#book" data-booking="demo">Book a demo</a>
       </div>
     </div>
+    <div class="hero__photo"><img src="site-assets/stage.webp" width="1600" height="2133" alt="A small stage set with an electric guitar, two microphone stands and a cajón" fetchpriority="high"></div>
   </section>
 
-  <section class="programmes" id="activities" aria-labelledby="act-h">
-    <div class="container">
-      <h2 id="act-h" class="section-head">Twelve programmes</h2>
+  <section class="activities" id="activities" aria-labelledby="activities-h">
+    <div class="activities__head">
+      <h2 id="activities-h">Find what your child loves</h2>
+      <p class="lead">Twelve activities. Choose one to start a booking.</p>
+    </div>
+    <ul class="mosaic">
+      <li class="tile" style="grid-area: football"><a href="#book" data-programme="Football"><img src="site-assets/training.webp" alt="Young players in training bibs gather around the centre circle of a pitch, seen from above" loading="lazy"><span>Football</span></a></li>
+      <li class="tile" style="grid-area: ballet"><a href="#book" data-programme="Ballet"><img src="site-assets/activities/ballet.webp" alt="Three young ballet dancers wait in the wings, watching the stage" loading="lazy"><span>Ballet</span></a></li>
+      <li class="tile" style="grid-area: swimming"><a href="#book" data-programme="Swimming"><img src="site-assets/activities/swimming.webp" alt="An instructor in the pool guides a learner through a stroke" loading="lazy"><span>Swimming</span></a></li>
+      <li class="tile" style="grid-area: chess"><a href="#book" data-programme="Chess"><img src="site-assets/activities/chess.webp" alt="A child lifts a chess piece over the board" loading="lazy"><span>Chess</span></a></li>
+      <li class="tile" style="grid-area: basketball"><a href="#book" data-programme="Basketball"><img src="site-assets/activities/basketball.webp" alt="Players jump for the ball under the hoop" loading="lazy"><span>Basketball</span></a></li>
+      <li class="tile" style="grid-area: coding"><a href="#book" data-programme="Coding"><img src="site-assets/activities/coding.webp" alt="A girl in glasses works at a laptop" loading="lazy"><span>Coding</span></a></li>
+      <li class="tile" style="grid-area: music"><a href="#book" data-programme="Music"><img src="site-assets/activities/music.webp" alt="A boy plays the drum kit while a coach plays guitar behind him" loading="lazy"><span>Music</span></a></li>
+      <li class="tile" style="grid-area: taekwondo"><a href="#book" data-programme="Taekwondo"><img src="site-assets/activities/taekwondo.webp" alt="A learner in a taekwondo uniform sits facing the mat" loading="lazy"><span>Taekwondo</span></a></li>
+      <li class="tile" style="grid-area: skating"><a href="#book" data-programme="Skating"><img src="site-assets/activities/skating.webp" alt="A child in a helmet laces up orange roller skates" loading="lazy"><span>Skating</span></a></li>
+      <li class="tile" style="grid-area: dance"><a href="#book" data-programme="Dance"><img src="site-assets/activities/dance.webp" alt="Dancers raise their arms under stage lights" loading="lazy"><span>Dance</span></a></li>
+      <li class="tile" style="grid-area: art"><a href="#book" data-programme="Art and craft"><img src="site-assets/activities/art.webp" alt="A learner paints at an easel" loading="lazy"><span>Art and craft</span></a></li>
+      <li class="tile" style="grid-area: ai"><a href="#book" data-programme="AI"><img src="site-assets/activities/ai.webp" alt="A small programmable robot lit in pink and blue" loading="lazy"><span>AI</span></a></li>
+    </ul>
+  </section>
 
-      <section class="stack" id="sport" aria-labelledby="sport-h">
-        <div class="stack__pane">
-          <h3 id="sport-h" class="code code--sport code--big">Sport</h3>
-        </div>
-        <div class="stack__flow">
-          <dl class="cells">
-            <div><dt>Football</dt><dd>Teamwork and discipline, with athletic skill and conditioning</dd></div>
-            <div><dt>Basketball</dt><dd>Skill, strategy and camaraderie in a fun environment</dd></div>
-            <div><dt>Swimming</dt><dd>Water confidence through to full strokes</dd></div>
-            <div><dt>Skating</dt><dd>Balance, coordination and confidence, recreational or competitive</dd></div>
-            <div><dt>Taekwondo</dt><dd>Discipline and self-control</dd></div>
-          </dl>
-          <figure class="photo stack__photo" data-slot="sport" data-alt="Academy learners at football, swimming, skating or taekwondo">
-            <img src="site-assets/sport-football-goal.jpg" width="1920" height="1920" alt="A football goal on a grass pitch with long tree shadows" style="object-position: 50% 45%" loading="lazy">
-          </figure>
-        </div>
-      </section>
+  <section class="panel sport" id="sport" aria-labelledby="sport-h">
+    <!-- 3D ball mounts here: replace the img with a canvas -->
+    <div class="ball sport__ball" data-ball><img src="site-assets/ball.webp" width="1400" height="1400" alt=""></div>
+    <div class="sport__head">
+      <h2 id="sport-h">Sport that builds discipline</h2>
+    </div>
+    <dl class="sport__list rows">
+      <div><dt>Football</dt><dd>Teamwork and discipline, with athletic skill and conditioning</dd></div>
+      <div><dt>Basketball</dt><dd>Skill, strategy and camaraderie in a fun environment</dd></div>
+      <div><dt>Swimming</dt><dd>Water confidence through to full strokes</dd></div>
+      <div><dt>Skating</dt><dd>Balance, coordination and confidence, recreational or competitive</dd></div>
+      <div><dt>Taekwondo</dt><dd>Discipline and self-control</dd></div>
+    </dl>
+  </section>
 
-      <section class="stack" id="arts" aria-labelledby="arts-h">
-        <div class="stack__pane">
-          <h3 id="arts-h" class="code code--arts code--big">Performing arts</h3>
-        </div>
-        <div class="stack__flow">
-          <dl class="cells">
-            <div><dt>Music</dt><dd>Drums, keyboard, guitar and vocal training</dd></div>
-            <div><dt>Ballet</dt><dd>Discipline and grace, expressed through movement</dd></div>
-            <div><dt>Dance</dt><dd>Creativity, expressed through dance</dd></div>
-          </dl>
-          <div class="pair">
-            <figure>
-              <div class="photo pair__photo" data-slot="lesson-1" data-alt="Two learners sharing a keyboard">
-                <img src="site-assets/music-keyboard.jpg" width="739" height="1600" alt="Two pupils in school jumpers play a keyboard side by side" style="object-position: 50% 56%" loading="lazy">
-              </div>
-              <figcaption>Keyboard, two learners at one instrument</figcaption>
-            </figure>
-            <figure>
-              <div class="photo pair__photo" data-slot="lesson-2" data-alt="A learner at the drum kit, sticks crossed">
-                <img src="site-assets/music-drums.jpg" width="739" height="1600" alt="A girl in a school jumper plays the drum kit" style="object-position: 50% 58%" loading="lazy">
-              </div>
-              <figcaption>Drums, learning to cross sticks</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
+  <section class="panel arts on-dark" id="arts" aria-labelledby="arts-h">
+    <div class="arts__rail" aria-hidden="true"></div>
+    <div class="arts__stage">
+      <div class="arts__photo"><img src="site-assets/guitar.webp" width="2000" height="1333" alt="An electric guitar leaning against an amplifier" loading="lazy"></div>
+      <h2 id="arts-h">Performing arts, from first note to stage</h2>
+      <div class="arts__side">
+        <p class="lead">Drums, keyboard, guitar, voice, ballet and dance.</p>
+        <a class="btn btn--light" href="#book">Ask about lessons</a>
+      </div>
+    </div>
+    <dl class="trio">
+      <div><dt>Music</dt><dd>Drums, keyboard, guitar and vocal training</dd></div>
+      <div><dt>Ballet</dt><dd>Discipline and grace, expressed through movement</dd></div>
+      <div><dt>Dance</dt><dd>Creativity, expressed through dance</dd></div>
+    </dl>
+  </section>
 
-      <section class="stack" id="mind" aria-labelledby="mind-h">
-        <div class="stack__pane">
-          <h3 id="mind-h" class="code code--mind code--big">Mind and tech</h3>
-        </div>
-        <div class="stack__flow">
-          <dl class="cells">
-            <div><dt>Chess</dt><dd>Strategic thinking, through competitive chess</dd></div>
-            <div><dt>Art and craft</dt><dd>Creativity and self-expression</dd></div>
-            <div><dt>Coding</dt><dd>Writing real programs from the first line</dd></div>
-            <div><dt>AI</dt><dd>How machines learn, by training small ones</dd></div>
-          </dl>
-          <div class="code-slot" data-slot="tech" data-kind="product" data-alt="Learners coding on laptops in a session">
-            <figure class="sheet" data-keep>
-              <figcaption class="sheet__head"><span>Coding</span><span>Sample first exercise</span></figcaption>
-              <pre class="notebook"><code>secret = 7
-guess = int(input("Guess a number: "))
+  <section class="mind" id="mind" aria-labelledby="mind-h">
+    <div class="mind__main">
+      <h2 id="mind-h">Mind and tech, learned by making</h2>
+      <dl class="quad">
+        <div><dt>Chess</dt><dd>Strategic thinking, through competitive chess</dd></div>
+        <div><dt>Art and craft</dt><dd>Creativity and self-expression</dd></div>
+        <div><dt>Coding</dt><dd>Writing real programs from the first line</dd></div>
+        <div><dt>AI</dt><dd>How machines learn, by training small ones</dd></div>
+      </dl>
+    </div>
+    <div class="mind__side">
+      <div class="mind__note">
+        <h3>A sample first exercise</h3>
+        <p>A guessing game in Python, for beginners.</p>
+      </div>
+      <div class="panel sheet on-dark" tabindex="0" role="region" aria-label="Python code sample">
+<pre><code>secret = <b>7</b>
+guess = int(input(<b>"Guess a number: "</b>))
 
 if guess == secret:
-    print("You got it")
+    print(<b>"You got it"</b>)
 else:
-    print("Try again")</code></pre>
-              <p class="sheet__foot">A guessing game in Python, for beginners</p>
-            </figure>
-          </div>
-        </div>
-      </section>
-    </div>
-  </section>
-
-  <section class="about band--ink" id="about" aria-labelledby="about-h">
-    <div class="container about__grid">
-      <div class="about__lead">
-        <h2 id="about-h" class="section-head">To be the leading centre of excellence for holistic talent development</h2>
-        <p class="lead">Our mission: to nurture creativity and showcase talent effectively.</p>
-        <p class="about__was">Formerly Eagle City Talent Academy.</p>
+    print(<b>"Try again"</b>)</code></pre>
       </div>
-      <dl class="why">
-        <div><dt>Experienced tutors</dt><dd>Qualified, dedicated instructors</dd></div>
-        <div><dt>Tailored programmes</dt><dd>Designed around each student</dd></div>
-        <div><dt>Holistic growth</dt><dd>In academics and beyond</dd></div>
-      </dl>
     </div>
   </section>
 
   <section class="values" aria-labelledby="values-h">
-    <div class="container">
-      <h2 id="values-h" class="section-head">Eight values</h2>
-      <dl class="boxes">
-        <div><dt>Excellence</dt><dd>Outstanding achievement and growth</dd></div>
-        <div><dt>Creativity</dt><dd>Innovative thinking and artistic expression</dd></div>
-        <div><dt>Integrity</dt><dd>Moral principle and trust</dd></div>
-        <div><dt>Teamwork</dt><dd>Working together towards common goals</dd></div>
-        <div><dt>Inclusivity</dt><dd>Embracing diversity in every aspect</dd></div>
-        <div><dt>Innovation</dt><dd>Creativity through technology</dd></div>
-        <div><dt>Leadership</dt><dd>Future leaders with strong values</dd></div>
-        <div><dt>Service</dt><dd>Community and social responsibility</dd></div>
-      </dl>
+    <div class="values__stage">
+      <img class="values__piece" src="site-assets/knight.webp" width="827" height="1700" alt="A black stone chess knight" loading="lazy">
     </div>
+    <h2 id="values-h">Eight values, in every session</h2>
+    <dl class="values__list">
+      <div><dt>Excellence</dt><dd>Outstanding achievement and growth</dd></div>
+      <div><dt>Creativity</dt><dd>Innovative thinking and artistic expression</dd></div>
+      <div><dt>Integrity</dt><dd>Moral principle and trust</dd></div>
+      <div><dt>Teamwork</dt><dd>Working together towards common goals</dd></div>
+      <div><dt>Inclusivity</dt><dd>Embracing diversity in every aspect</dd></div>
+      <div><dt>Innovation</dt><dd>Creativity through technology</dd></div>
+      <div><dt>Leadership</dt><dd>Future leaders with strong values</dd></div>
+      <div><dt>Service</dt><dd>Community and social responsibility</dd></div>
+    </dl>
   </section>
 
-  <section class="who" id="questions" aria-labelledby="who-h">
-    <div class="container">
-      <h2 id="who-h" class="section-head">Who we work with</h2>
-      <div class="who__grid">
-        <div class="who__cell">
-          <h3>Schools</h3>
-          <p>Book a consultation. We look at your timetable and spaces, then propose a programme.</p>
-        </div>
-        <div class="who__cell">
-          <h3>Parents</h3>
-          <p>Tell us your child’s school and age, and we will say what is running.</p>
-        </div>
-        <div class="who__cell">
-          <h3>Community organisations</h3>
-          <p>We build lasting partnerships with groups who share our values.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="book" id="book" aria-labelledby="book-h">
-    <div class="container book__grid">
-      <div class="book__head">
-        <h2 id="book-h" class="section-head">Book a consultation</h2>
-        <p class="lead">For a school programme, your child or your organisation.</p>
-        <dl class="facts">
-          <div><dt>Call</dt><dd><a href="tel:+254706471362">+254 706 471 362</a></dd></div>
-          <div><dt>Email</dt><dd><span class="fill" data-fill="email">address to be added</span></dd></div>
-          <div><dt>Where</dt><dd>Nairobi, <span class="fill" data-fill="area">area to be confirmed</span></dd></div>
+  <section class="split" id="academy" aria-label="The academy">
+    <div class="panel life on-dark">
+      <img src="site-assets/keyboard.webp" width="739" height="1308" alt="Two pupils in school jumpers play a keyboard side by side" loading="lazy">
+      <div class="why">
+        <dl>
+          <div><dt>Experienced tutors</dt><dd>Qualified, dedicated instructors</dd></div>
+          <div><dt>Tailored programmes</dt><dd>Designed around each student</dd></div>
+          <div><dt>Holistic growth</dt><dd>In academics and beyond</dd></div>
         </dl>
       </div>
-      <form class="form" data-endpoint="" novalidate>
-        <fieldset class="seg">
-          <legend>I am enquiring as</legend>
+    </div>
+    <div class="panel mission">
+      <p>Our mission is to nurture creativity and showcase talent effectively.</p>
+      <p class="lead">We want to be the leading centre of excellence for holistic talent development. Formerly Eagle City Talent Academy.</p>
+      <div class="mission__mark"><img src="site-assets/logo-mark.webp" width="590" height="165" alt="Imperial Talent Academy logo" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="who" id="who" aria-labelledby="who-h">
+    <h2 id="who-h">Who we work with</h2>
+    <div class="who__grid">
+      <div>
+        <h3>Schools</h3>
+        <p>We look at your timetable and spaces, then propose a programme.</p>
+        <a href="#book" data-role="school">Enquire as a school</a>
+      </div>
+      <div>
+        <h3>Parents</h3>
+        <p>Tell us your child’s school and age, and we will say what is running.</p>
+        <a href="#book" data-role="parent">Enquire as a parent</a>
+      </div>
+      <div>
+        <h3>Community organisations</h3>
+        <p>We build lasting partnerships with groups who share our values.</p>
+        <a href="#book" data-role="org">Enquire as an organisation</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="split fees" id="fees" aria-labelledby="fees-h">
+    <div class="panel fees__card">
+      <h2 id="fees-h">One fee per term</h2>
+      <div>
+        <p class="fees__sum"><span>KSh</span> 3,500</p>
+        <p class="lead">per child, per term</p>
+      </div>
+      <p class="fees__note">Demos are paid, and the same charges apply. Terms and conditions apply.</p>
+      <div class="cta">
+        <a class="btn" href="#book" data-booking="consultation">Book a consultation</a>
+        <a class="btn btn--line" href="#book" data-booking="demo">Book a demo</a>
+      </div>
+    </div>
+    <div class="panel fees__photo"><img src="site-assets/boots.webp" width="1600" height="1067" alt="A footballer in red socks and white boots steps towards the ball" loading="lazy"></div>
+  </section>
+
+  <section class="panel book" id="book" aria-labelledby="book-h">
+    <div>
+      <h2 id="book-h">Book a consultation or a demo</h2>
+      <p class="lead">For a school programme, your child or your organisation.</p>
+      <a class="book__tel" href="tel:+254706471362">+254 706 471 362</a>
+    </div>
+    <form class="form" data-endpoint="" novalidate>
+      <fieldset class="wide">
+        <legend>I want to book</legend>
+        <div class="seg__row seg__row--two">
+          <input type="radio" name="booking" id="booking-consultation" value="consultation" checked><label for="booking-consultation">A consultation</label>
+          <input type="radio" name="booking" id="booking-demo" value="demo"><label for="booking-demo">A demo</label>
+        </div>
+        <p class="form__fee" id="demo-fee" aria-live="polite"></p>
+      </fieldset>
+      <fieldset class="wide">
+        <legend>I am enquiring as</legend>
+        <div class="seg__row">
           <input type="radio" name="role" id="role-school" value="school" checked><label for="role-school">A school</label>
           <input type="radio" name="role" id="role-parent" value="parent"><label for="role-parent">A parent</label>
           <input type="radio" name="role" id="role-org" value="organisation"><label for="role-org">An organisation</label>
-        </fieldset>
-        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-        <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
-        <div class="field field--wide"><label for="f-school">School or organisation</label><input id="f-school" name="school" type="text" autocomplete="organization"></div>
-        <div class="field field--wide"><label for="f-int">Interested in</label><input id="f-int" name="interest" type="text"></div>
-        <div class="form__foot">
-          <button class="btn btn--primary btn--block" type="submit">Request a consultation</button>
-          <p class="form__help" id="form-help" aria-live="polite"></p>
         </div>
-      </form>
-    </div>
+      </fieldset>
+      <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <div class="field wide"><label for="f-school">School or organisation</label><input id="f-school" name="school" type="text" autocomplete="organization"></div>
+      <div class="field wide"><label for="f-int">Activity</label><select id="f-int" name="activity"><option value="">Not sure, or several</option><option>Football</option><option>Basketball</option><option>Swimming</option><option>Skating</option><option>Taekwondo</option><option>Music</option><option>Ballet</option><option>Dance</option><option>Chess</option><option>Art and craft</option><option>Coding</option><option>AI</option></select></div>
+      <div class="wide">
+        <button class="btn" type="submit" id="f-submit">Request a consultation</button>
+        <p class="form__help" id="form-help" aria-live="polite"></p>
+      </div>
+    </form>
   </section>
 </main>
+</div>
 
-<footer class="footer band--ink">
-  <div class="container footer__grid">
-    <a class="brand brand--foot" href="#top" aria-label="Imperial Talent Academy, back to top">
-      <span class="brand__crop"><img src="site-assets/logo.jpg" width="1280" height="1075" alt="" loading="lazy"></span>
-    </a>
-    <p class="colophon" data-credits>Imperial Talent Academy, formerly Eagle City Talent Academy, Nairobi, Kenya. Call <a href="tel:+254706471362">+254 706 471 362</a> or <a href="#book">book a consultation</a>. Photographs by Imperial Talent Academy; football goal by <a href="https://commons.wikimedia.org/wiki/File:Goal_on_the_move_(5772132849).jpg">Håkan Dahlström</a> (CC BY 2.0, Wikimedia Commons).</p>
+<footer class="foot on-dark">
+  <div class="foot__grid">
+    <nav aria-label="Footer">
+      <a href="#sport">Sport</a>
+      <a href="#arts">Performing arts</a>
+      <a href="#mind">Mind and tech</a>
+      <a href="#academy">The academy</a>
+      <a href="#fees">Fees</a>
+    </nav>
+    <div>
+      <p class="foot__k">Imperial Talent Academy</p>
+      <p class="foot__v">Nairobi, Kenya</p>
+    </div>
+    <div>
+      <p class="foot__k">Contact</p>
+      <a class="foot__v" href="tel:+254706471362">+254 706 471 362</a><br>
+      <a class="foot__v" href="#book" data-booking="consultation">Book a consultation</a><br>
+      <a class="foot__v" href="#book" data-booking="demo">Book a demo</a>
+    </div>
   </div>
 </footer>
 
 <script>
 (() => {
-  document.querySelectorAll('form[data-endpoint]').forEach((form) => {
-    const help = form.querySelector('[aria-live]');
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const bad = [...form.querySelectorAll('input[required]')].filter((i) => !i.checkValidity());
-      form.querySelectorAll('input').forEach((i) => i.removeAttribute('aria-invalid'));
-      if (bad.length) { bad.forEach((i) => { i.setAttribute('aria-invalid', 'true'); i.setAttribute('aria-describedby', help.id); }); help.textContent = 'Add your name and a phone number so we can reach you.'; bad[0].focus(); return; }
-      if (!form.dataset.endpoint) { help.textContent = 'Nothing was sent: this form is not connected yet. Call +254 706 471 362 instead.'; return; }
-      fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form) })
-        .then((r) => { help.textContent = r.ok ? 'Thank you. We will call you to arrange a time.' : 'That did not go through. Try again in a minute.'; })
-        .catch(() => { help.textContent = 'That did not go through. Try again in a minute.'; });
+  const top = document.querySelector('.top');
+  const setStuck = () => top.classList.toggle('is-stuck', scrollY > 8);
+  addEventListener('scroll', setStuck, { passive: true });
+  setStuck();
+
+  const menu = document.getElementById('menu'), toggle = document.querySelector('.top__menu');
+  const setMenu = (open) => { menu.classList.toggle('is-open', open); toggle.setAttribute('aria-expanded', open); };
+  toggle.addEventListener('click', () => setMenu(!menu.classList.contains('is-open')));
+  menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('click', (e) => { if (!e.target.closest('.top__bar')) setMenu(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.classList.contains('is-open')) { setMenu(false); toggle.focus(); } });
+
+  // Reveal items once as they scroll into view. Anything already on screen is left alone.
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const items = document.querySelectorAll('main h2, .activities__head .lead, .tile, .sport__ball, .rows > div, .arts__side, .trio > div, .quad > div, .mind__note, .sheet, .values__list > div, .why, .mission > p, .who__grid > div, .fees__sum, .fees__sum + .lead, .fees__note, .fees .cta');
+    const seen = new IntersectionObserver((entries) => {
+      const order = new Map();
+      entries.filter((e) => e.isIntersecting).forEach(({ target: el, boundingClientRect: box }) => {
+        const n = order.get(el.parentElement) || 0;
+        if (box.bottom > 0) order.set(el.parentElement, n + 1);
+        el.style.setProperty('--delay', Math.min(n, 5) * 90 + 'ms');
+        el.classList.add('is-in');
+        el.addEventListener('transitionend', function done(e) {
+          if (e.target !== el || e.propertyName !== 'transform') return;
+          el.classList.remove('reveal', 'is-in');
+          el.style.removeProperty('--delay');
+          el.removeEventListener('transitionend', done);
+        });
+        seen.unobserve(el);
+      });
+    }, { rootMargin: '99999px 0px -8% 0px' });
+    items.forEach((el) => {
+      if (el.getBoundingClientRect().top < innerHeight) return;
+      el.classList.add('reveal');
+      seen.observe(el);
     });
+  }
+
+  document.querySelectorAll('[data-role]').forEach((a) => a.addEventListener('click', () => {
+    document.getElementById('role-' + a.dataset.role).checked = true;
+  }));
+
+  const setBooking = () => {
+    const demo = document.getElementById('booking-demo').checked;
+    document.getElementById('f-submit').textContent = demo ? 'Request a demo' : 'Request a consultation';
+    document.getElementById('demo-fee').textContent = demo ? 'Demos are paid: KSh 3,500 per child, per term. Terms and conditions apply.' : '';
+  };
+  document.querySelectorAll('[name=booking]').forEach((i) => i.addEventListener('change', setBooking));
+  document.querySelectorAll('[data-booking]').forEach((a) => a.addEventListener('click', () => {
+    document.getElementById('booking-' + a.dataset.booking).checked = true;
+    setBooking();
+  }));
+  document.querySelectorAll('[data-programme]').forEach((a) => a.addEventListener('click', () => {
+    document.getElementById('f-int').value = a.dataset.programme;
+  }));
+  setBooking();
+
+  const form = document.querySelector('form[data-endpoint]'), help = document.getElementById('form-help');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    form.querySelectorAll('input').forEach((i) => { i.removeAttribute('aria-invalid'); i.removeAttribute('aria-describedby'); });
+    const bad = [...form.querySelectorAll('input[required]')].filter((i) => !i.value.trim());
+    if (bad.length) {
+      bad.forEach((i) => { i.setAttribute('aria-invalid', 'true'); i.setAttribute('aria-describedby', help.id); });
+      help.textContent = 'Add your name and a phone number so we can reach you.';
+      bad[0].focus();
+      return;
+    }
+    if (!form.dataset.endpoint) { help.textContent = 'Nothing was sent: this form is not connected yet. Call +254 706 471 362 instead.'; return; }
+    const failed = 'That did not go through. Try again in a minute.';
+    fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form) })
+      .then((r) => { help.textContent = r.ok ? 'Thank you. We will call you to arrange a time.' : failed; })
+      .catch(() => { help.textContent = failed; });
   });
 })();
 </script>
-<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
-document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
 </body>
 </html>

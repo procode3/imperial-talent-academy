@@ -158,8 +158,7 @@ main > *, .split > * { min-width: 0; }
 .field input[aria-invalid] { border-color: #a3260f; }
 .seg__row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 8px; padding: 6px; border-radius: 12px; background: var(--page); }
 .seg__row--two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.form__fee { font-size: var(--t-small); }
-.form__fee:not(:empty) { margin-top: 10px; }
+.form__price { max-width: 56ch; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--ink-2); text-wrap: pretty; }
 .seg__row input { position: absolute; opacity: 0; }
 .seg__row label { position: relative; z-index: 0; display: grid; place-items: center; min-height: 48px; border-radius: 8px; text-align: center; cursor: pointer; }
 .seg__row label::before, .seg__row label::after { content: ""; position: absolute; z-index: -1; inset: 0; border-radius: inherit; opacity: 0; transition: opacity .2s var(--ease); }

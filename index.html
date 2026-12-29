@@ -184,12 +184,12 @@ else:
 
   <section class="split fees" id="fees" aria-labelledby="fees-h">
     <div class="panel fees__card">
-      <h2 id="fees-h">One fee per term</h2>
+      <h2 id="fees-h">Our price</h2>
       <div>
         <p class="fees__sum"><span>KSh</span> 3,500</p>
-        <p class="lead">per child, per term</p>
+        <p class="lead">per term per child, negotiable</p>
       </div>
-      <p class="fees__note">Demos are paid, and the same charges apply. Terms and conditions apply.</p>
+      <p class="fees__note">Terms and conditions of pay during school demonstrations and show apply.</p>
       <div class="cta">
         <a class="btn" href="#book" data-booking="consultation">Book a consultation</a>
         <a class="btn btn--line" href="#book" data-booking="demo">Book a demo</a>
@@ -211,7 +211,6 @@ else:
           <input type="radio" name="booking" id="booking-consultation" value="consultation" checked><label for="booking-consultation">A consultation</label>
           <input type="radio" name="booking" id="booking-demo" value="demo"><label for="booking-demo">A demo</label>
         </div>
-        <p class="form__fee" id="demo-fee" aria-live="polite"></p>
       </fieldset>
       <fieldset class="wide">
         <legend>I am enquiring as</legend>
@@ -228,6 +227,7 @@ else:
       <div class="wide">
         <button class="btn" type="submit" id="f-submit">Request a consultation</button>
         <p class="form__help" id="form-help" aria-live="polite"></p>
+        <p class="form__price">Our price is Ksh. 3500 per term per child negotiable. Terms and conditions of pay during school demonstrations and show apply.</p>
       </div>
     </form>
   </section>
@@ -303,7 +303,6 @@ else:
   const setBooking = () => {
     const demo = document.getElementById('booking-demo').checked;
     document.getElementById('f-submit').textContent = demo ? 'Request a demo' : 'Request a consultation';
-    document.getElementById('demo-fee').textContent = demo ? 'Demos are paid: KSh 3,500 per child, per term. Terms and conditions apply.' : '';
   };
   document.querySelectorAll('[name=booking]').forEach((i) => i.addEventListener('change', setBooking));
   document.querySelectorAll('[data-booking]').forEach((a) => a.addEventListener('click', () => {
